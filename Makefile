@@ -1,5 +1,5 @@
 # Makefile for plugin-lib-python
-# Copyright (C) 2003-2025 ITRS Group Ltd. All rights reserved
+# Copyright (C) 2003-2026 ITRS Group Ltd. All rights reserved
 
 # List special make targets that are not associated with files
 .PHONY: help venv3 version verify test tox3 lint doc format clean
@@ -60,9 +60,9 @@ version:
 
 # Build a Wheel package
 build: clean version venv3
-	cp LICENSE README.md plugnpy; \
-	source .venv3/bin/activate ; \
-	python setup.py sdist bdist_wheel; \
+	cp LICENSE README.md plugnpy && \
+	source .venv3/bin/activate && \
+	python setup.py sdist bdist_wheel && \
 	rm plugnpy/LICENSE plugnpy/README.md
 
 # Run tests and linting
@@ -70,20 +70,20 @@ verify: lint test
 
 # Test using tox
 test: venv3
-	source .venv3/bin/activate ; \
-	python -m tox ; \
+	source .venv3/bin/activate && \
+	python -m tox && \
 	coverage html
 
 # Run tests on python3
 tox3: venv3
-	source .venv3/bin/activate ; \
+	source .venv3/bin/activate && \
 	python -m tox -e plugnpy
 
 # Evaluate code
 lint: venv3
-	source .venv3/bin/activate ; \
-	pyflakes ${PROJECT} ; \
-	pylint ${PROJECT} ; \
+	source .venv3/bin/activate && \
+	pyflakes ${PROJECT} && \
+	pylint ${PROJECT} && \
 	pycodestyle --max-line-length=120 ${PROJECT}
 
 # Generate source code documentation

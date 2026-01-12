@@ -1,7 +1,7 @@
 """
 Argument Parser class for use in service checks.
 Based on argparse.ArgumentParser but overwrites exiting calls to exit Unknowns.
-Copyright (C) 2003-2025 ITRS Group Limited. All rights reserved
+Copyright (C) 2003-2026 ITRS Group Limited. All rights reserved
 """
 
 import argparse

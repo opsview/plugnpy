@@ -1,6 +1,6 @@
 """
 plugnpy - A Simple Python Library for creating Opsview Opspack plugins
-Copyright (C) 2003-2025 ITRS Group Limited. All rights reserved
+Copyright (C) 2003-2026 ITRS Group Limited. All rights reserved
 """
 
 __version__ = '2.1.0'

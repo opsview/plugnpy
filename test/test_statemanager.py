@@ -1,6 +1,6 @@
 """
 Unit tests for PlugNPy statemanager.py
-Copyright (C) 2003-2025 ITRS Group Ltd. All rights reserved
+Copyright (C) 2003-2026 ITRS Group Ltd. All rights reserved
 """
 
 import functools
@@ -102,7 +102,7 @@ def test_state_manager_client_store_data(data, timestamp, send, status, exceptio
         smclient.store_data(KEY, data, TTL, timestamp)
         assert mock_send.call_args == mocker.call(
             smclient._http_client.post,
-            'store_data', 
+            'store_data',
             {
                 'namespace': NAMESPACE,
                 'key': KEY,
@@ -139,7 +139,7 @@ def test_state_manager_client_fetch_data(send, status, exception, expected, mock
         assert smclient.fetch_data(KEY) == expected
         assert mock_send.call_args == mocker.call(
             smclient._http_client.post,
-            'fetch_data', 
+            'fetch_data',
             {
                 'namespace': NAMESPACE,
                 'key': KEY,
