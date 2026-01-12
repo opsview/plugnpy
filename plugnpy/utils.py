@@ -1,6 +1,6 @@
 """
 Helpful utility functions.
-Copyright (C) 2003-2025 ITRS Group Limited. All rights reserved
+Copyright (C) 2003-2026 ITRS Group Limited. All rights reserved
 """
 
 import hashlib

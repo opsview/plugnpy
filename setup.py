@@ -1,5 +1,7 @@
-"""Packaging settings."""
-
+"""
+Packaging settings.
+Copyright (C) 2003-2026 ITRS Group Limited. All rights reserved
+"""
 
 from codecs import open
 from os.path import dirname, join
@@ -50,7 +52,7 @@ setup(
         'License :: Apache-2.0',
         'Natural Language :: English',
         'Operating System :: OS Independent',
-        'Programming Language :: Python :: 3.7',
+        'Programming Language :: Python :: 3.9',
     ],
     keywords='plugnpy',
     packages=['plugnpy'],

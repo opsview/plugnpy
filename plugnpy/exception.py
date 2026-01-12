@@ -1,7 +1,7 @@
 """
 Exceptions to be called by service check plugins when the appropriate situations arrive.
 None of these have special behaviour.
-Copyright (C) 2003-2025 ITRS Group Limited. All rights reserved
+Copyright (C) 2003-2026 ITRS Group Limited. All rights reserved
 """
 
 
